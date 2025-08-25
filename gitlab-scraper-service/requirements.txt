@@ -1,0 +1,9 @@
+requests==2.31.0
+beautifulsoup4==4.12.2
+lxml==4.9.3
+urllib3==2.0.7
+tqdm==4.66.1
+validators==0.22.0
+gitpython==3.1.40
+markdown==3.5.1
+python-frontmatter==1.0.0
